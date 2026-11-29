@@ -145,6 +145,15 @@ jobs:
             platform: ubuntu-latest
             backend: pyside6
             coverage: cov
+          # DEBUG: does PySide6 6.12.0 None-refcount abort (PYSIDE-3474) also hit macOS/Windows?
+          - python: "3.11"
+            platform: macos-15
+            backend: pyside6
+            coverage: cov
+          - python: "3.11"
+            platform: windows-latest
+            backend: pyside6
+            coverage: cov
           # linux aarch64 test
           - python: "3.14"
             platform: ubuntu-24.04-arm
